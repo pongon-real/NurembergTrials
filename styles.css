@@ -2,6 +2,7 @@ h1{
   text-align: center;
   background-color: Blue;
   width: auto;
+  margin: auto;
 }
 h2{
   text-align: center;
@@ -10,4 +11,8 @@ h2{
 p{
   text-align: center;
   width: auto;
+  margin: auto;
+}
+img{
+  margin: auto;
 }
