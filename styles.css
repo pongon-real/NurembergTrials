@@ -24,3 +24,9 @@ a {
   text-align: center;
   width: auto;
  }
+span{
+  margin: auto;
+  font-size: 20px; 
+  text-align: center;
+  width: auto;
+}
